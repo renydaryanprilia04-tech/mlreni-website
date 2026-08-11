@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontak Mabar INERRA - MLBB</title>
+</head>
+<body bgcolor="#0b132b" text="#ffffff">
+
+    <!-- Navigasi -->
+    <table border="0" width="100%" bgcolor="#1c2541" cellpadding="12">
+        <tr>
+            <td align="center">
+                <a href="index.html" style="color: #ffffff;">BERANDA</a> | 
+                <a href="profil.html" style="color: #ffffff;">PROFIL</a> | 
+                <a href="galeri.html" style="color: #ffffff;">GALERI</a> | 
+                <a href="artikel.html" style="color: #ffffff;">ARTIKEL</a> | 
+                <a href="kontak.html" style="color: #5bc0be;"><b><u>KONTAK</u></b></a>
+            </td>
+        </tr>
+    </table>
+    <hr color="#5bc0be">
+
+    <h2>Form Pendaftaran Main Bareng (Mabar)</h2>
+    <p>Ingin push rank bareng sampai immo? Silakan isi formulir di bawah ini agar tim kami bisa menghubungi dan mengundang Anda ke dalam room game.</p>
+
+    <!-- Formulir HTML Wajib -->
+    <form action="#" method="POST">
+        <table border="0" cellpadding="8" cellspacing="0">
+            <tr>
+                <td><label for="nickname">Nickname ML</label></td>
+                <td>:</td>
+                <td><input type="text" id="nickname" name="nickname" placeholder="Contoh: ineraa.." required size="30"></td>
+            </tr>
+            <tr>
+                <td><label for="idgame">ID & Server</label></td>
+                <td>:</td>
+                <td><input type="text" id="idgame" name="idgame" placeholder="Contoh: 1342781525" required></td>
+            </tr>
+            <tr>
+                <td><label for="role">Role Utama Anda</label></td>
+                <td>:</td>
+                <td>
+                    <select id="role" name="role">
+                        <option value="Roamer">Roamer / Tank</option>
+                        <option value="Jungler">Jungler / Assassin</option>
+                        <option value="Midlaner">Midlaner / Mage</option>
+                        <option value="Goldlaner">Goldlaner / Marksman</option>
+                        <option value="EXPlaner">EXP Laner / Fighter</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top"><label for="catatan">Hero Andalan & Winrate</label></td>
+                <td valign="top">:</td>
+                <td><textarea id="catatan" name="catatan" rows="5" cols="40" placeholder="Sebutkan hero andalan beserta statistiknya (contoh: Fanny WR 65%)..." required></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>
+                    <input type="submit" value="Kirim Data Mabar">
+                    <input type="reset" value="Reset Form">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <hr color="#1c2541">
+    <p align="center"><small>&copy; 2026 - Proyek HTML Game MLBB RENY XII RPL 2.</small></p>
+
+</body>
+</html>
